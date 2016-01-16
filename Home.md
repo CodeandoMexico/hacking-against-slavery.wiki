@@ -1,1 +1,1 @@
-Welcome to the hacking-against-slavery wiki!
+Descripción del proyecto
