@@ -4,6 +4,8 @@ Artículos, referencias bibliográficas, datasets, etc.
 
 ## Perspectiva global
 
+* [How to hack against slavery](http://www.huffingtonpost.com/eric-schles/how-to-hack-against-slave_b_4518930.html)
+
 * [How thousands of domestic workers were left vulnerable to "modern day slavery" in the UK](https://www.globalcitizen.org/en/content/how-thousands-of-domestic-workers-were-left-vulner/)
 
 * [Meet a 21st-Century Slave](http://mobile.nytimes.com/2015/10/25/opinion/sunday/meet-a-21st-century-slave.html)
@@ -25,11 +27,13 @@ Artículos, referencias bibliográficas, datasets, etc.
 * [Novios, cómplices de la trata de sus parejas](http://www.milenio.com/monterrey/Novios-complices-trata-parejas_0_617938238.html)
 
 
+
 # Proyectos
 
 * [Fighting Human  Trafficking: Open Data, Big Data, and Python](https://wiredcraft.com/blog/human-trafficking-open-data-python/)
 
 * [How to free modern slaves: Three tech solutions that are working](http://humantrafficking.csmonitor.com/three-tech-solutions-that-are-working)
+
 
 
 # Casos
@@ -45,6 +49,8 @@ Artículos, referencias bibliográficas, datasets, etc.
 ## En otros países
 
 * [Autoridades desmantelan red de tráfico sexual de mexicanas que operaba en 8 estados de EU](http://www.sinembargo.mx/30-10-2015/1535395) 
+
+
 
 # Campañas existentes
 
@@ -63,6 +69,8 @@ Artículos, referencias bibliográficas, datasets, etc.
 * [Sin clientes, no hay trata](http://www.jus.gob.ar/noalatrata.aspx) (Argentina)
 
 * [Tinder Sex Trafficking Campaign – Immigrant Council](http://www.eightytwenty.ie/blog/tinder-sex-trafficking-campaign-immigration-council/) (Irlanda)
+
+
 
 # Libros
 
