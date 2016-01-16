@@ -48,8 +48,6 @@ Artículos, referencias bibliográficas, datasets, etc.
 
 # Campañas existentes
 
-## En México
-
 * [Sin Trata](http://sintrata.org/) (México)
 
 * [Lanzamos junto con Polaris línea Binacional Contra la Trata de Personas](http://consejociudadanodf.org.mx/2015/10/01/lanzamos-junto-con-polaris-linea-binacional-contra-la-trata-de-personas/) (México - Estados Unidos)
