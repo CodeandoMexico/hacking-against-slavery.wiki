@@ -1,0 +1,1 @@
+Arquitectura de la plataforma y otros aspectos técnicos.
