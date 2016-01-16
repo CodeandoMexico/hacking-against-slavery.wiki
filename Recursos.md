@@ -42,7 +42,7 @@ Artículos, referencias bibliográficas, datasets, etc.
 
 * [Las desaparecidas de Nuevo León](http://websanjuanamartinez.com.mx/niegan-alerta-de-genero-en-nuevo-leon/)
 
-* ["Quítate el vestido y haz topless; ahí comenzó mi prisión"](http://www.multimedios.com/telediario/local/quitate-vestido-y-haz-topless.html)
+* ["Quítate el vestido y haz topless"; ahí comenzó mi prisión](http://www.multimedios.com/telediario/local/quitate-vestido-y-haz-topless.html)
 
 * [Trata infantil en NL deja ganancias millonarias](http://www.milenio.com/monterrey/Trata-infantil-NL-ganancias-millonarias_0_617338302.html)
 
