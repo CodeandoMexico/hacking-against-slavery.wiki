@@ -24,6 +24,7 @@ Artículos, referencias bibliográficas, datasets, etc.
 
 * [Fighting Human  Trafficking: Open Data, Big Data, and Python](https://wiredcraft.com/blog/human-trafficking-open-data-python/)
 * [How to free modern slaves: Three tech solutions that are working](http://humantrafficking.csmonitor.com/three-tech-solutions-that-are-working)
+* [7 Ways Technology Is Fighting Human Trafficking] (http://www.forbes.com/sites/rebeccasadwick/2016/01/11/tech-fighting-human-trafficking/)
 
 
 
