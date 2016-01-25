@@ -52,6 +52,7 @@ Artículos, referencias bibliográficas, datasets, etc.
 * [Twitter: Report a child sexual exploitation issue](https://support.twitter.com/forms/cse) (Global)
 * [Sin clientes, no hay trata](http://www.jus.gob.ar/noalatrata.aspx) (Argentina)
 * [Tinder Sex Trafficking Campaign – Immigrant Council](http://www.eightytwenty.ie/blog/tinder-sex-trafficking-campaign-immigration-council/) (Irlanda)
+* [La campaña del corazón azul - UNODC] (https://www.unodc.org/blueheart/) (Internacional - México - Brasil)
 
 
 
