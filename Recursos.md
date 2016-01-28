@@ -9,6 +9,10 @@ Artículos, referencias bibliográficas, datasets, etc.
 * [Meet a 21st-Century Slave](http://mobile.nytimes.com/2015/10/25/opinion/sunday/meet-a-21st-century-slave.html)
 * [The Unthinkable Is Happening in Our Own ‘Backyard’](https://medium.com/@jenna_elfman/jenna-elfman-the-unthinkable-is-happening-in-our-own-backyard-468d5035feaf#.us14uqqn2)
 * [Las prostitutas y el machismo](http://elpais.com/elpais/2015/11/03/eps/1446554871_974966.html)
+* [Trafficking in Persons Report - July 2015](http://www.state.gov/documents/organization/245365.pdf)
+* [Think your supply chain is free of slavery? Think again](http://www.cips.org/en/supply-management/analysis/2016/february/think-your-supply-chain-is-free-of-slavery-think-again/)
+
+
 
 ## En México
 
@@ -39,6 +43,7 @@ Artículos, referencias bibliográficas, datasets, etc.
 ## En otros países
 
 * [Autoridades desmantelan red de tráfico sexual de mexicanas que operaba en 8 estados de EU](http://www.sinembargo.mx/30-10-2015/1535395) 
+* [Florida Strip Clubs, Massage Parlors Required To Post Signs To Help Trafficking Victims](http://www.huffingtonpost.com/entry/florida-strip-clubs-massage-parlors-required-to-post-signs-to-human-trafficking-victims_us_568af260e4b014efe0db612d)
 
 
 
@@ -59,3 +64,10 @@ Artículos, referencias bibliográficas, datasets, etc.
 # Libros
 
 * [Not for Sale: The Return of the Global Slave Trade -- and How We Can Fight It](http://www.amazon.com.mx/Not-Sale-Return-Global-Trade/dp/0061998834/)
+
+
+
+# Videos y Documentales
+
+* [Not My Life](http://notmylifeactioncenter.com/products/not-my-life-en-espanol)
+* [Ted Talk "Where Were You?" por Matt Friedman](http://www.youtube.com/watch?v=rUR_yFYDtOo)
